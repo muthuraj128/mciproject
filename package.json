@@ -1,0 +1,25 @@
+{
+  "name": "biometric-attendance-system",
+  "version": "1.0.0",
+  "description": "Biometric Attendance System with ESP32 and PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "attendance",
+    "biometric",
+    "esp32",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.3"
+  }
+}
